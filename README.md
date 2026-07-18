@@ -14,6 +14,20 @@ is the **RGB** solution only.
 > On the sample flight: **XY ≈ 4.5 m**, **Z ≈ 6 m**, **3D ≈ 7.3 m** over ~600 m of
 > travel (≈0.5 % drift) — reproducible offline, no GPU, with the bundled data.
 
+## Results (sample flight)
+
+**Horizontal (XY)** — bird's-eye view, ground truth vs. estimate colored by error.
+The green segment is the 450-frame calibration window; the rest is GPS-denied.
+
+![XY trajectory: estimate vs GT, ~4.5 m error](assets/xy_result.png)
+
+**Vertical (Z)** — altitude over time. Monocular Z is the hard part; decorrelation
+keeps the real motion (solution std ≈ GT std) instead of collapsing it.
+
+![Z / altitude over time, ~6.3 m error](assets/z_result.png)
+
+*(Plot titles are in Turkish — the original project language.)*
+
 ---
 
 ## How it works
