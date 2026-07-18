@@ -1,0 +1,12 @@
+# Core — offline pipeline (alignment + Z + evaluation). No GPU needed.
+numpy
+pandas
+scipy
+opencv-python
+pyyaml
+
+# --- DPVO stage (Stage 1, GPU) is NOT installed via pip ---
+# DPVO ships compiled CUDA extensions and must be installed from source in its
+# own environment. See the README "Install DPVO" section:
+#   https://github.com/princeton-vl/DPVO
+# torch / torch-scatter etc. come from DPVO's own environment.yml.

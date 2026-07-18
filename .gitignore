@@ -1,0 +1,37 @@
+# Private competition config (server credentials)
+config/competition.yaml
+
+# Model weights — download separately, never commit (see README)
+*.pth
+*.pt
+*.onnx
+*.safetensors
+models/rgb_models/gps/dpvo.pth
+models/termal_models/
+
+# Third-party source (clone DPVO here, do not vendor it)
+third_party/dpvo_repo/
+
+# Bulk media / datasets
+*.mp4
+*.avi
+*.mov
+data/
+datasets/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# Generated outputs
+logs/
+*_traj.txt.out
+*.png.tmp
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
